@@ -1,6 +1,6 @@
 cask "sagamail" do
-  version "2.0.1"
-  sha256 "0453daf14a010955a7e0f7951aa8891036ded3c6c6575dc4d43db932059ec74f"
+  version "2.0.2"
+  sha256 "429a6839d52c90033d319f48b47b16ace507fda914ae5fe2428111acce81d2fb"
 
   url "https://sagamail.app/releases/SagaMail-#{version}.dmg"
   name "SagaMail"

@@ -1,6 +1,6 @@
 cask "launchgate" do
-  version "0.4.78"
-  sha256 "0094b009421f33ba3959b403dcb0035a67512d3558cde7789527b484cfd1bc38"
+  version "0.5.0"
+  sha256 "659bb2626159f2a888e9fa797ffcde4aa7598a554c38e0e8242f8ba9238e590b"
 
   url "https://downloads.vohux.com/launchgate/LaunchGate-#{version}.dmg"
   name "LaunchGate"

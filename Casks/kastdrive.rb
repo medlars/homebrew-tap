@@ -1,6 +1,6 @@
 cask "kastdrive" do
-  version "0.2.2"
-  sha256 "178b30fcd4d7d6aa262fdc787973f7c039ab95c5f231e1547ce26db6b4856e85"
+  version "0.2.3"
+  sha256 "ae7e1079cd1df5f74b45dff20136fef1c4cd2d085d9cb27087657301ef27b7f6"
 
   url "https://downloads.vohux.com/kastdrive/KastDrive-#{version}.dmg"
   name "KastDrive"

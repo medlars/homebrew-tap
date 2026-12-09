@@ -1,10 +1,10 @@
 cask "sagamail" do
-  version "2.1.0"
-  sha256 "f2ad450b017dbba7cfa053ccdbe45f1cb73e8ec2c47ba74c3e9f010736952942"
+  version "2.2.0"
+  sha256 "735e02176e3f2da0a1180944c13f7316782ce8e38e0970f8dbb56696d2675ba3"
 
   url "https://sagamail.app/releases/SagaMail-#{version}.dmg"
   name "SagaMail"
-  desc "Local-first macOS email client with 35-tool MCP server and PHIPA security locks"
+  desc "Local-first macOS email client with 40-tool MCP server and PHIPA security locks"
   homepage "https://sagamail.app"
 
   livecheck do

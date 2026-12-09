@@ -1,6 +1,6 @@
 cask "panomac" do
-  version "0.2.0"
-  sha256 "9d2fb39acc40bd6b874230834efafc08ff201bc5bcb288af35a81527986ce7ba"
+  version "0.2.1"
+  sha256 "99d1272abc6804e88592e000b42a296fba868b3961cd97b3cf97c3df71a5ef3c"
 
   url "https://downloads.vohux.com/panomac/PanoMac-#{version}.dmg"
   name "PanoMac"

@@ -1,6 +1,6 @@
 cask "fleetrunner" do
-  version "2.0.0"
-  sha256 "6103ae23facff3744d08b00b97078eef173bd84f9731de526514a2faeb9087e2"
+  version "2.1.0"
+  sha256 "0124ea6bc6ce94511d6cc03a24bccd9d4f87a4ff818968ab42875bc2b0aa2261"
 
   url "https://downloads.vohux.com/fleetrunner/FleetRunner-#{version}.dmg"
   name "FleetRunner"
@@ -12,7 +12,7 @@ cask "fleetrunner" do
     strategy :sparkle
   end
 
-  depends_on macos: :ventura
+  depends_on macos: ">= :sonoma"
 
   app "FleetRunner.app"
   binary "#{appdir}/FleetRunner.app/Contents/MacOS/fleetrunnerctl"

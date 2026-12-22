@@ -1,6 +1,6 @@
 cask "verscout" do
-  version "3.0.0.15"
-  sha256 "772833c4b019c4755446ffabab2d856af7f8a1aaec3b1c7af15176afcdd733a5"
+  version "3.0.0.17"
+  sha256 "7062b0373fa51f58cddb58b9d710b466d95c15bfab4dd17ec9d99856c9597fdc"
 
   url "https://downloads.vohux.com/verscout/Verscout-#{version}.dmg"
   name "Verscout"

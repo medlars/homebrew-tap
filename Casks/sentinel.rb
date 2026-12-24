@@ -4,7 +4,7 @@ cask "sentinel" do
 
   url "https://downloads.vohux.com/sentinel/Sentinel-#{version}.dmg"
   name "Sentinel"
-  desc "Native macOS guardrail suite, 15 code-quality scanners, and zero-Terminal Setup Wizard for AI coding agents"
+  desc "Local AST guardrails, Multi-Agent Cockpit, and AI Pool for AI coding agents"
   homepage "https://sentinelforclaude.com"
 
   livecheck do

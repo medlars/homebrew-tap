@@ -1,6 +1,6 @@
 cask "sentinel" do
-  version "0.1.2"
-  sha256 "ebf4aae52e6fc62782fb5e9496bc8e2685bdddd1762c346fb4620c346c51b8f4"
+  version "0.1.3"
+  sha256 "cc29fbefc65931cc48874d5915e4b68f1429bab81ef09868e21bcedf9f6221cc"
 
   url "https://releases.sentinelforclaude.com/Sentinel-#{version}.dmg"
   name "Sentinel"

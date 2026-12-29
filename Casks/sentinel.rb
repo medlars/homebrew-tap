@@ -1,8 +1,8 @@
 cask "sentinel" do
-  version "0.1.1"
-  sha256 "b911277e13a56a732a9bd35de4fd6afc5dd5b384d2e3220b50c4fee727438b8c"
+  version "0.1.2"
+  sha256 "ebf4aae52e6fc62782fb5e9496bc8e2685bdddd1762c346fb4620c346c51b8f4"
 
-  url "https://downloads.vohux.com/sentinel/Sentinel-#{version}.dmg"
+  url "https://releases.sentinelforclaude.com/Sentinel-#{version}.dmg"
   name "Sentinel"
   desc "Local AST guardrails, Multi-Agent Cockpit, and AI Pool for AI coding agents"
   homepage "https://sentinelforclaude.com"
